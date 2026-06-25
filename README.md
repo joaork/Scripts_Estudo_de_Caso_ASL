@@ -2,7 +2,7 @@
 
 Simulação e comparação de controladores **PID** e **SMC (Sliding Mode Control)** aplicados a um braço robótico com 2 articulações, desenvolvida em MATLAB.
 
-> Trabalho acadêmico — Grupo G3 · Engenharia de Computação · UTFPR Apucarana
+> Trabalho acadêmico — Grupo G3 - Engenharia de Computação - UTFPR Apucarana
 
 ---
 
